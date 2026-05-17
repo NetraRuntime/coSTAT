@@ -1,0 +1,41 @@
+Metadata-Version: 2.4
+Name: costat
+Version: 0.1.0
+Summary: Deterministic statistical analysis CLI with audited LLM language steps
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: jinja2>=3.1
+Requires-Dist: matplotlib>=3.8
+Requires-Dist: nbformat>=5.10
+Requires-Dist: numpy>=1.26
+Requires-Dist: openai>=1.30
+Requires-Dist: openpyxl>=3.1
+Requires-Dist: pandas>=2.2
+Requires-Dist: pingouin>=0.5
+Requires-Dist: pyreadstat>=1.2
+Requires-Dist: python-pptx>=0.6.23
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: rich>=13.7
+Requires-Dist: scikit-learn>=1.5
+Requires-Dist: scikit-posthocs>=0.9
+Requires-Dist: scipy>=1.13
+Requires-Dist: seaborn>=0.13
+Requires-Dist: statsmodels>=0.14
+Provides-Extra: dev
+Requires-Dist: pytest>=8.2; extra == "dev"
+Requires-Dist: pytest-mock>=3.14; extra == "dev"
+Dynamic: license-file
+
+# coSTAT
+
+End-to-end statistical analysis: data in, publication-ready results out.
+
+## Tech Stack
+
+- Python 3.11+
+- pandas, numpy
+- scipy, statsmodels, pingouin, scikit-posthocs
+- rich CLI
+- OpenRouter via the openai SDK for language-only steps
+- Session archives stored at `~/.costat/sessions/`

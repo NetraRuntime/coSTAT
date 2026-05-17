@@ -1,0 +1,2 @@
+[console_scripts]
+costat = costat.cli:main

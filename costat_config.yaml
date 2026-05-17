@@ -1,0 +1,16 @@
+defaults:
+  alpha: 0.05
+  power_target: 0.80
+  explanation_mode: plain_english
+  output_format: markdown
+  normality_test: shapiro_wilk
+  variance_test: levene
+  posthoc_default: tukey_hsd
+  posthoc_correction: holm
+  effect_sizes: true
+  bayesian: false
+
+llm:
+  provider: openrouter
+  model: anthropic/claude-3.5-sonnet
+  temperature: 0.1
